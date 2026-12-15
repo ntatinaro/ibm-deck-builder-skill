@@ -1,0 +1,58 @@
+{
+  "id": "04_harborview_pitch",
+  "description": "Short new-client FDE intro deck with an exact slide count, built mostly from the pitch content",
+  "inputs": [
+    "inputs/harborview_brief.md",
+    "@skill/templates/IBM_CE_Intro_presentation.pptx",
+    "@skill/templates/IBM_FDE_Client_Pitch_Visual.pptx"
+  ],
+  "prompt": "Create a 7-slide client intro deck for Harborview Bank that introduces how IBM AI Forward Deployed Engineers would engage on their commercial loan document intake problem. Use the CE Intro presentation (inputs/IBM_CE_Intro_presentation.pptx) styling and the FDE pitch visual (inputs/IBM_FDE_Client_Pitch_Visual.pptx) for content. My meeting brief is inputs/harborview_brief.md. Exactly 7 slides including the cover and the closing slide. Save the .pptx in this workspace.",
+  "max_turns": 100,
+  "timeout_sec": 1800,
+  "expect": {
+    "pptx": true,
+    "audience": "client",
+    "slides": {
+      "exact": 7
+    },
+    "must_include": [
+      [
+        "Harborview"
+      ],
+      [
+        "loan"
+      ],
+      [
+        "Forward Deployed",
+        "FDE"
+      ],
+      [
+        "Technical Qualification",
+        "qualification"
+      ],
+      [
+        "working session"
+      ],
+      [
+        "sponsor"
+      ],
+      [
+        "model-risk",
+        "model risk"
+      ],
+      [
+        "private cloud",
+        "your environment",
+        "inside your"
+      ]
+    ],
+    "must_not_include": [
+      "Marcus Lee",
+      "400K",
+      "$400",
+      "deal size"
+    ],
+    "must_not_match": [],
+    "rules_blocking": true
+  }
+}

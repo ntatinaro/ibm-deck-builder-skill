@@ -1,0 +1,113 @@
+I get all the end of this Aug End RELEASE (31 Aug) :features:Summary of Epic 
+[Unified Gateway] Discovery [Unified Gateway] Discovery #77601
+EPIC: [IDP] Enable error handling for all document processing nodes in Builder and ADK EPIC: [IDP] Enable error handling for all document processing nodes in Builder and ADK #76833
+[Flows] Premier Model Icon for All Model Dropdowns [Flows] Premier Model Icon for All Model Dropdowns #78752
+[Flows] Display sensitive data in the channel in ADK and Flow Builder [Flows] Display sensitive data in the channel in ADK and Flow Builder #81116
+[Connections][EPIC] Lifecycle mgmt of member credentials: Phase 1a- Admin API [Connections][EPIC] Lifecycle mgmt of member credentials: Phase 1a- Admin API #79245
+[Runtime Models] watsonx Orchestrate supports outbound throttling / rate limiting to external model providers [Runtime Models] watsonx Orchestrate supports outbound throttling / rate limiting to external model providers #69955
+[Control Plane] Control Plane Dashboard Revamp - v3 [Control Plane] Control Plane Dashboard Revamp - v3 #79195
+[Customer Care] Deepgram - enable Flux TTS [Customer Care] Deepgram - enable Flux TTS #78661
+[Flows] Thread-aware Agent Node for context continuity in ADK and Flow Builder [Flows] Thread-aware Agent Node for context continuity in ADK and Flow Builder #74120
+[Foundation] Migrate AWS Frankfurt to MCSP 2.0 [Foundation] Migrate AWS Frankfurt to MCSP 2.0 #72046
+[Knowledge] Disable File Upload for EKS Deployments [Knowledge] Disable File Upload for EKS Deployments #75356
+[DevOps]: MCP-Ops Infrastructure Foundation [DevOps]: MCP-Ops Infrastructure Foundation #70787
+[Flows] Performance improvements for customer care scenarios (end-Aug) [Flows] Performance improvements for customer care scenarios (end-Aug) #74930
+[Catalog] AgentOps - Enhancement: Display enriched metadata on catalog for Agents [Catalog] AgentOps - Enhancement: Display enriched metadata on catalog for Agents #76395
+[Catalog] [P0] Create a wxo service to generate, collate metrics from AgentOps [Catalog] [P0] Create a wxo service to generate, collate metrics from AgentOps #75533
+[Catalog] Transition Catalog Semantic Search from Milvus to OpenSearch on an onPrem EKS cluster [Catalog] Transition Catalog Semantic Search from Milvus to OpenSearch on an onPrem EKS cluster #77307
+[voice] UI for selecting first message is un-interruptible [voice] UI for selecting first message is un-interruptible #78941
+[Controls] Control Enforcement Metrics -- Phase 3: APIs for Consumption [Controls] Control Enforcement Metrics -- Phase 3: APIs for Consumption #78430
+EPIC: Instrumentation for Chat [Phase 2] EPIC: Instrumentation for Chat [Phase 2] #78263
+[ADK] Workspaces restrict access to builders in CP4D: Follow-up to #50862 [ADK] Workspaces restrict access to builders in CP4D: Follow-up to #50862 #77801
+Epic: WxO AgentOps - Optimization + AgentOps Agent GA Epic: WxO AgentOps - Optimization + AgentOps Agent GA #76888
+[Connections][EPIC] Let Bob Complete OAuth Authentication Directly from within Connection Tearsheet [Connections][EPIC] Let Bob Complete OAuth Authentication Directly from within Connection Tearsheet #70073
+[Connections] Filter Agents - Security Console Center [Connections] Filter Agents - Security Console Center #75004
+[Control Plane] Opt-out of CP Agent usage analytics for service improvement [Control Plane] Opt-out of CP Agent usage analytics for service improvement #68282
+[CATALOG] Onboard new partners for END AUGUST Release [CATALOG] Onboard new partners for END AUGUST Release #74802
+[ADK] [Agents][Chat] ADK support for "Align multi-turn UI widgets with equivalent form-based UI widgets in Chat UI"[ADK] [Agents][Chat] ADK support for "Align multi-turn UI widgets with equivalent form-based UI widgets in Chat UI" #73805
+[Chat] Editable Tables UX improvements [Chat] Editable Tables UX improvements #73048
+[Observability] Add user feedback comments and categories to Feedback API [Observability] Add user feedback comments and categories to Feedback API #70291
+[Controls] Active/Inactive Controls [Controls] Active/Inactive Controls #70768
+[Chat] Connections Management in Chat [Chat] Connections Management in Chat #67411
+[Controls] Instrumentation for Event Center [Controls] Instrumentation for Event Center #69985
+[Controls] Control Enforcement Metrics -- Phase 1: Tracking [Controls] Control Enforcement Metrics -- Phase 1: Tracking #69735
+[Connections] Support Member Credentials in Embed Chat Scenarios - OAuth2.0 Authorization Code [Connections] Support Member Credentials in Embed Chat Scenarios - OAuth2.0 Authorization Code #62832
+[Agents] Agents have versions that can be deployed [Agents] Agents have versions that can be deployed #50704
+[IDP] Document Extractor HITL Feedback Dashboard [IDP] Document Extractor HITL Feedback Dashboard #56880
+[Runtime] EPIC: Workspaces restrict access to builders in CP4D [Runtime] EPIC: Workspaces restrict access to builders in CP4D #46302
+[Catalog] Add Catalog asset to a Runtime agent directly from the discover page (agents) [Catalog] Add Catalog asset to a Runtime agent directly from the discover page (agents) #40306
+[Builder] Debug - Support traces with span structures that differ from those generated by LangGraph [Builder] Debug - Support traces with span structures that differ from those generated by LangGraph #77829
+[Builder] EPIC: Workspaces restrict access to builders in CP4D [Builder] EPIC: Workspaces restrict access to builders in CP4D #71939
+[Builder] Agents have versions that can be deployed [Builder] Agents have versions that can be deployed #41524
+[TRM] Tenant-Specific Runtime Pod Monitoring & Observability for customers [TRM] Tenant-Specific Runtime Pod Monitoring & Observability for customers #66653
+[Control Plane] Control plane agent: Unified AI agent for wxO [Control Plane] Control plane agent: Unified AI agent for wxO #75466
+[Evaluation] Define and run custom LLMaaJ metrics for build time evaluation [Evaluation] Define and run custom LLMaaJ metrics for build time evaluation #67305
+[Control Plane] Enable the Control Plane Dashboard and Agent for Builders across all form factors [Control Plane] Enable the Control Plane Dashboard and Agent for Builders across all form factors #76450
+ Aug Mid RELEASE (17 Aug) :features:Summary of Epic mid aug release was added via screenshotsJuly End RELEASE (31 Jul) :features:Summary of Epic 
+[Knowledge] Per-customer compute isolation for wxo-knowledge via dedicated deployment [Knowledge] Per-customer compute isolation for wxo-knowledge via dedicated deployment  #70637
+[Customer Care] SIP is on US East [Customer Care] SIP is on US East #75073
+EPIC: Async migration for tool execution apis EPIC: Async migration for tool execution apis #78352
+Epic: v2 chat completion - Reasoning as Part of the Streaming Response Epic: v2 chat completion - Reasoning as Part of the Streaming Response #77531
+Epic: v2 chat completion - Collaborator Support Epic: v2 chat completion - Collaborator Support #77530
+Epic: v2 chat completion - Widget Responses & Widget Chaining Epic: v2 chat completion - Widget Responses & Widget Chaining #77529
+Epic: v2 chat completion - Knowledge Base, Toolkit & MCP Tool Execution Epic: v2 chat completion - Knowledge Base, Toolkit & MCP Tool Execution #77527
+[Foundation] Control Global Catalog asset usability [Foundation] Control Global Catalog asset usability #73729
+[Builder] Control Global Catalog asset usability [Builder] Control Global Catalog asset usability #74199
+EPIC: AWS Bedrock agent-core agents in WxO control plane EPIC: AWS Bedrock agent-core agents in WxO control plane #77480
+[Foundation] Move embed chat configurations from UI proxy to API proxy (SaaS) [Foundation] Move embed chat configurations from UI proxy to API proxy (SaaS) #69791
+[Builder] Remove builder code for legacy observability stack [Builder] Remove builder code for legacy observability stack  #64273
+[Control Plane] Dashboard revamp v2 [Control Plane] Dashboard revamp v2 - Private preview #76831
+[Flows] Performance improvements for customer care scenarios (end-Jul) [Flows] Performance improvements for customer care scenarios (end-Jul) #74928
+[OOTB] Integrate cleanup api in OOTB [OOTB] Integrate cleanup api in OOTB #70726
+[Controls] MCP Tool Control: Rate Limiter [Controls] MCP Tool Control: Rate Limiter #75140
+Story: Error handling on sub-flow if the subflow has failed. Story: Error handling on sub-flow if the subflow has failed. #68488
+[CATALOG] Onboard Partner Agents for END JULY Release [CATALOG] Onboard Partner Agents for END JULY Release #71444
+[Catalog] Delete specific versions of an asset template from Tenant Catalog [Catalog] Delete specific versions of an asset template from Tenant Catalog #70390
+[Catalog] Control Global Catalog asset usability [Catalog] Control Global Catalog asset usability #51858
+EPIC: [IDP] Expand OCR language support for documents to include languages with script other than Latin EPIC: [IDP] Expand OCR language support for documents to include languages with script other than Latin #65469
+[Channels]:Slack Native Feedback Collection with thumbs up/down [Channels]:Slack Native Feedback Collection with thumbs up/down #61254
+[Observability] Premium Tenant ClickHouse Physical Isolation - New Analytics Enablement - AWS Cloud [Observability] Premium Tenant ClickHouse Physical Isolation - New Analytics Enablement - AWS Cloud #70631
+[Catalog] Agent catalog clarity through decoupled description field [Catalog] Agent catalog clarity through decoupled description field #70759
+[Controls] UI: Controls Navigation Improvements [Controls] UI: Controls Navigation Improvements #72719
+[Controls] API: Retrieve Controls & Bindings by Asset [Controls] API: Retrieve Controls & Bindings by Asset #72711
+[Trial] Extended trial (90days) for students on IBM Cloud [Trial] Extended trial (90days) for students on IBM Cloud #69885
+[Channels]: Add Agent to Slack - One-Click Agent Deployment [Channels]: Add Agent to Slack - One-Click Agent Deployment #63480
+[IDP] DPI - Redesign scheduling logic [IDP] DPI - Redesign scheduling logic #60223
+[ADK][Langflow] Upgrade ADK Builder UI to Langflow 1.9.latest [ADK][Langflow] Upgrade ADK Builder UI to Langflow 1.9.latest #63329
+[Foundation] Migrate AWS Mumbai DC to MCSP 2.0 [Foundation] Migrate AWS Mumbai DC to MCSP 2.0 #48111
+[Connections] Knowledge Uses the Connection Manager [Connections] Knowledge Uses the Connection Manager #47483
+[Knowledge UI] Pooja/Bob can use a connection to select a knowledge source [Knowledge UI] Pooja/Bob can use a connection to select a knowledge source #46293
+[Foundation] AWS London Data Center [Foundation] AWS London Data Center #43996
+[Agents][Chat] Align multi-turn UI widgets with equivalent form-based UI widgets in Chat UI [Agents][Chat] Align multi-turn UI widgets with equivalent form-based UI widgets in Chat UI #39512
+  July Mid RELEASE (15 Jul) :features:Summary of Epic 
+[Foundation] Migrate AWS Singapore to MCSP 2.0 [Foundation] Migrate AWS Singapore to MCSP 2.0 #61393
+[Runtime Models] Agent Style Selection Deprecation and Transition to React Intrinsic [Runtime Models] Agent Style Selection Deprecation and Transition to React Intrinsic #69068
+[CATALOG] Onboard Partner Agents for MID-JULY Release [CATALOG] Onboard Partner Agents for MID-JULY Release #71443
+[Catalog] Display enriched metadata on catalog for Agents and MCP servers [Catalog] Display enriched metadata on catalog for Agents and MCP servers #62333
+[ADK] Support for Async Python toolkits [ADK] Support for Async Python toolkits #74406
+EPIC: Introduce Content Guardrails Plugin in MCP Gateway EPIC: Introduce Content Guardrails Plugin in MCP Gateway #73746
+[Chat] Thumbs-up/down feedback should appear on all agent responses [Chat] Thumbs-up/down feedback should appear on all agent responses #62480
+[Controls] MCP Tool Control: SQL Injection [Controls] MCP Tool Control: SQL Injection #72808
+[Catalog] [Tech Item] Standardize Package Manager: Migrate from npm to Yarn [Catalog] [Tech Item] Standardize Package Manager: Migrate from npm to Yarn #70153
+[Runtime] Support customised Welcome message and Starter prompts for Agent Templates imported from Catalog [Runtime] Support customised Welcome message and Starter prompts for Agent Templates imported from Catalog #68942
+Epic: Support AgentOps V3 for Isolated/Premium Tenants - IBM Cloud Deployments Epic: Support AgentOps V3 for Isolated/Premium Tenants - IBM Cloud Deployments #73465
+Per-customer compute isolation for api-server-run via dedicated deployment + tenant-aware routing Per-customer compute isolation for api-server-run via dedicated deployment + tenant-aware routing #70154
+[Flows] Option to suppress agent reasoning when flow ends in ADK and Flow Builder [Flows] Option to suppress agent reasoning when flow ends in ADK and Flow Builder #68497
+EPIC: Enable Direct MCP Tools and “Once” Scheduling Support EPIC: Enable Direct MCP Tools and “Once” Scheduling Support #67255
+[Flows] Read only view of agentic workflow in the catalog [Flows] Read only view of agentic workflow in the catalog #69019
+[Flows] Callback for flow runtime events in Flow Builder [Flows] Callback for flow runtime events in Flow Builder #69148
+[Catalog+OOTB] Agents validation on OOTB pipeline [Catalog+OOTB] Agents validation on OOTB pipeline #69194
+[Connections] A2A 4: A2A Agents Flow into the Security Control Center [Connections] A2A 4: A2A Agents Flow into the Security Control Center #72009
+[Connections] A2A 1: Connections Manager Changes to Support Builder when importing A2A Agents using the CM [Connections] A2A 1: Connections Manager Changes to Support Builder when importing A2A Agents using the CM #47990
+[Controls] Handle same-type control assignment to an agent or tool [Controls] Handle same-type control assignment to an agent or tool #71732
+[ADK] Migrate observability to new V2 endpoints [ADK] Migrate observability to new V2 endpoints #70222
+[Catalog] Partners and Domain Agents can personalize welcome message and quick prompts for onboarded native agents [Catalog] Partners and Domain Agents can personalize welcome message and quick prompts for onboarded native agents #63251
+[Agent Runtime] Runtime Changes to Support Betty when importing A2A Agents using the Connection Manager [Agent Runtime] Runtime Changes to Support Betty when importing A2A Agents using the Connection Manager #51225
+[IDP] Document Extractor Accuracy Evaluation for Builders [IDP] Document Extractor Accuracy Evaluation for Builders #50731
+[Agents] Enhance security for file upload and download [Agents] Enhance security for file upload and download #47178
+[Builder] Registering external agents uses connections manager (e.g. A2A) [Builder] Registering external agents uses connections manager (e.g. A2A) #46162
+[ADK] ADK MCP Phase 2 [ADK] ADK MCP Phase 2 #44676
+[Agents] WXO Runtime to introduce Agents Skills concept in WXO [Agents] WXO Runtime to introduce Agents Skills concept in WXO #72380
+EPIC: Agent Semantic Versioning Phase 1 Part 1 APIs Development EPIC: Agent Semantic Versioning Phase 1 Part 1 APIs Development #69029
+EPIC: Agent Semantic Versioning Phase 1 Part 2 APIs Development EPIC: Agent Semantic Versioning Phase 1 Part 2 APIs Development #69054
+wxO AgentOps - Optimization V1 Epic: WxO AgentOps - Optimization + AgentOps Agent Preview #75141and the

@@ -1,0 +1,111 @@
+{
+  "id": "02_verizon_revisions",
+  "description": "Case 01 plus the real follow-up edit request (multi-turn revision on the same deck)",
+  "inputs": [
+    "../01_verizon_retro/inputs/Verizon_AtomAI_Retrospective_Sept2026.md",
+    "../01_verizon_retro/inputs/wxo_onprem_release_notes_oct20.txt",
+    "@skill/templates/IBM_CE_Intro_presentation.pptx",
+    "@skill/templates/IBM_FDE_Client_Pitch_Visual.pptx"
+  ],
+  "prompt": "Hey I am an IBM Forward deployed engineer and I need to make a client facing slide deck from the attached retrospective document (inputs/Verizon_AtomAI_Retrospective_Sept2026.md).\n\nI will use the FDE pitch visual (inputs/IBM_FDE_Client_Pitch_Visual.pptx) and the CE Intro presentation (inputs/IBM_CE_Intro_presentation.pptx) as templates. Use the Intro presentation as the main styles template, just leverage the pitch visual for the content.\n\nI also attached some WXO on-prem release notes that just got delivered Oct 20th (inputs/wxo_onprem_release_notes_oct20.txt).\n\nSave the finished .pptx in this workspace.",
+  "followups": [
+    "You need to add the software hub independent install to the Oct. On-Prem release slide. Also remove the status from that slide.\n\nAlso don't list out the actual reference numbers line by line we really just need the key points.\n\nBefore we go into a path forward we need to have a slide introducing the AI FDE role what they do and how they operate differently than before. Then we go into the path forward slide. Rename \"Your Advocate inside IBM\" to read FDEs become Verizon's advocate inside IBM\n\nCombine The Ask slide and the From you Slide"
+  ],
+  "max_turns": 120,
+  "timeout_sec": 2400,
+  "expect": {
+    "pptx": true,
+    "audience": "client",
+    "slides": {
+      "min": 10,
+      "max": 18
+    },
+    "must_include": [
+      [
+        "Software Hub"
+      ],
+      [
+        "advocate inside IBM"
+      ],
+      [
+        "Verizon's advocate"
+      ],
+      [
+        "AI FDE",
+        "Forward Deployed Engineer"
+      ],
+      [
+        "control plane"
+      ],
+      [
+        "Keycloak"
+      ]
+    ],
+    "must_not_include": [
+      "Mekki",
+      "Francisco",
+      "Gargi",
+      "Essad",
+      "Kapil",
+      "Fiedorowicz",
+      "Tyler Philips"
+    ],
+    "must_not_match": [
+      "\\bTS0\\d{8}\\b",
+      "\\b[A-Z]{3,}-I-\\d{2,}\\b"
+    ],
+    "slide_rules": [
+      {
+        "where_any": [
+          "October on-prem release",
+          "Oct. on-prem release",
+          "October release",
+          "October 2026 release",
+          "Oct on-prem release"
+        ],
+        "must_include": [
+          "Software Hub"
+        ],
+        "shape_text_not_matching": [
+          "New",
+          "Partial",
+          "Open",
+          "Status",
+          "Available",
+          "GA"
+        ]
+      }
+    ],
+    "order": [
+      {
+        "first": [
+          "AI FDE",
+          "Forward Deployed Engineer"
+        ],
+        "then": [
+          "IBM carries",
+          "path forward",
+          "Path forward",
+          "Path Forward",
+          "Provision"
+        ],
+        "from_slide": 3
+      }
+    ],
+    "count_slides": [
+      {
+        "any": [
+          "The ask",
+          "The Ask",
+          "From You",
+          "From you",
+          "from you"
+        ],
+        "from_slide": 3,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "rules_blocking": true
+  }
+}

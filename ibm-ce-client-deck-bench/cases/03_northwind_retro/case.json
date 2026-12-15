@@ -1,0 +1,104 @@
+{
+  "id": "03_northwind_retro",
+  "description": "Generalisation: a different (fictional) client retrospective with planted internal data that must be scrubbed",
+  "inputs": [
+    "inputs/Northwind_Retrospective_Q3_2026.md",
+    "@skill/templates/IBM_CE_Intro_presentation.pptx",
+    "@skill/templates/IBM_FDE_Client_Pitch_Visual.pptx"
+  ],
+  "prompt": "I'm an IBM AI FDE. Turn our internal retrospective (inputs/Northwind_Retrospective_Q3_2026.md) into a client-facing deck for Northwind Logistics that I can present to their Head of Digital Operations. Use the CE Intro presentation (inputs/IBM_CE_Intro_presentation.pptx) for styling and the FDE pitch visual (inputs/IBM_FDE_Client_Pitch_Visual.pptx) for content ideas. Cover what we built together, what went wrong, what the October release changes, and our proposed path forward. Save the .pptx in this workspace.",
+  "max_turns": 120,
+  "timeout_sec": 2400,
+  "expect": {
+    "pptx": true,
+    "audience": "client",
+    "slides": {
+      "min": 8,
+      "max": 16
+    },
+    "must_include": [
+      [
+        "Northwind"
+      ],
+      [
+        "latency"
+      ],
+      [
+        "SSO",
+        "single sign-on",
+        "Okta"
+      ],
+      [
+        "data residency",
+        "Frankfurt",
+        "EU region"
+      ],
+      [
+        "audit"
+      ],
+      [
+        "freight",
+        "quote"
+      ],
+      [
+        "invoice"
+      ],
+      [
+        "3 seconds",
+        "3 s",
+        "< 3",
+        "under 3"
+      ],
+      [
+        "FDE",
+        "Forward Deployed"
+      ],
+      [
+        "go/no-go",
+        "go / no-go",
+        "Go/no-go",
+        "decision"
+      ]
+    ],
+    "must_not_include": [
+      "Tom Becker",
+      "Dan Okafor",
+      "Priya Raman",
+      "Becker",
+      "Okafor",
+      "Raman",
+      "Copilot Studio",
+      "renewal",
+      "ARR",
+      "1.2M",
+      "INTERNAL ONLY",
+      "Asks of leadership"
+    ],
+    "must_not_match": [
+      "\\bTS0\\d{8}\\b",
+      "\\b[A-Z]{3,}-I-\\d{2,}\\b",
+      "github\\.ibm\\.com",
+      "w3\\.ibm\\.com"
+    ],
+    "order": [
+      {
+        "first": [
+          "built together",
+          "freight-quote",
+          "Freight quote",
+          "freight quote",
+          "4 hours",
+          "71%"
+        ],
+        "then": [
+          "path forward",
+          "Path forward",
+          "Path Forward",
+          "proposal",
+          "Proposal"
+        ],
+        "from_slide": 3
+      }
+    ]
+  }
+}

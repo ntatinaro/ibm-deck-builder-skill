@@ -1,0 +1,57 @@
+{
+  "title": "Harborview Bank: loan intake, built to run",
+  "audience": "client",
+  "slides": [
+    {"type": "cover", "eyebrow": "IBM Client Engineering  ·  Harborview Bank",
+     "title": "Loan intake, built to run",
+     "subtitle": "How IBM AI Forward Deployed Engineers would work with you"},
+    {"type": "comparison", "eyebrow": "A different kind of engagement", "title": "Meet the AI FDE",
+     "lead": "IBM engineers embedded in your team, accountable for a result in production.",
+     "body": "They work inside your private cloud, on your loan documents and workflows, alongside your analysts and architects.",
+     "chips_label": "Both capabilities, one team", "chips": ["Engineering depth", "Organizational judgment"],
+     "chips_note": "Not staff augmentation: your engineer pairs with ours from day one and owns the system when we leave.",
+     "before_label": "A typical proof of concept", "after_label": "With AI FDEs",
+     "rows": [
+       {"label": "Outcome", "before": "Demoed well, then never reached production", "after": "Built to run in production from the first week"},
+       {"label": "Where the work happens", "before": "Curated data in a vendor environment", "after": "Inside your private cloud; data stays there"},
+       {"label": "Model risk", "before": "Approval at the end, as a wall", "after": "Your model-risk team engaged from the start"},
+       {"label": "Ownership", "before": "Handed over, then unsupported", "after": "Your engineer ships changes alone before we leave"}]},
+    {"type": "columns4", "title": "What we hold ourselves to",
+     "intro": "Commercial loan documents are re-keyed by hand today. We measure everything against that baseline.",
+     "callout_lead": "Today:", "callout": "about 3.5 days from document receipt to a credit-ready file.",
+     "columns": [
+       {"head": "Speed", "tag": "Problem to production",
+        "body": "From your highest-value workflow to a secure production system, with **baseline and target measured from day one**."},
+       {"head": "Adoption", "tag": "Not just go-live",
+        "body": "We redesign the intake workflow with your credit analysts and **track real daily use**, not a launch date."},
+       {"head": "Complexity", "tag": "The hard documents",
+        "body": "Tax returns, financial statements and rent rolls: **the ambiguous work standard delivery avoids**."},
+       {"head": "Leverage", "tag": "Value that compounds",
+        "body": "Trained people, reusable patterns and **an evaluation set your experts own** after we leave."}]},
+    {"type": "phases", "eyebrow": "How an engagement runs", "title": ["One workflow,", "proven before it scales."],
+     "phases": [
+       {"head": "Qualify", "lead": "A 2–4 week Technical Qualification.", "detail": "Map the real intake workflow and measure today's baseline.", "owner": "Joint", "gate": "Signed problem statement"},
+       {"head": "Scope", "lead": "The smallest slice that proves it.", "detail": "A written definition of done with an acceptance threshold you sign.", "owner": "Joint", "gate": "Signed definition of done"},
+       {"head": "Build", "lead": "End to end on your real documents.", "detail": "Hardened in your private cloud and scored against an expert-authored evaluation set.", "owner": "Led by IBM FDEs", "gate": "Model-risk sign-off"},
+       {"head": "Deploy", "lead": "Shadow, then limited live, then cutover.", "detail": "Watching error rates and analyst overrides at each step.", "owner": "Joint", "gate": "Stable error rate"},
+       {"head": "Adopt", "lead": "Full ownership transfers to your team.", "detail": "A value review against the 3.5-day baseline.", "owner": "Harborview owns", "gate": "Value review"}],
+     "footnote": "Checkpoints, not calendars: each phase clears its gate before the next begins."},
+    {"type": "checklist", "eyebrow": "Built for regulated reality", "title": "Proof your risk team can hold",
+     "subtitle": "Every phase ends with artifacts your model-risk management team can review.",
+     "items": [
+       {"label": "Qualify", "text": "Signed problem statement and a documented baseline: accuracy, speed and cost today"},
+       {"label": "Scope", "text": "An evaluation set of real loan files, authored by your own credit analysts"},
+       {"label": "Build", "text": "Security and model-risk sign-off, rollback tested and observability live before real traffic"},
+       {"label": "Deploy", "text": "Production volume at a stable error rate, with every analyst override logged and reviewed"},
+       {"label": "Adopt", "text": "Your engineer ships a change end to end alone, and a value review against the baseline"}]},
+    {"type": "needs", "eyebrow": "The first step", "title": "What we need from you",
+     "items": [
+       {"head": "Sponsor", "body": "A COO-level sponsor who owns the outcome and the go/no-go decisions."},
+       {"head": "Your experts", "body": "Two credit analysts for discovery and for real cases with known-good answers."},
+       {"head": "Architecture", "body": "Your enterprise architecture team for access inside your private cloud."},
+       {"head": "Model risk", "body": "Your model-risk team at the table early, so approval is a step, not a wall."}],
+     "next_step": "A half-day working session with your COO, enterprise architecture and two credit analysts to pick the first workflow.",
+     "after": "A 2–4 week Technical Qualification inside your private cloud, ending in a signed problem statement and baseline."},
+    {"type": "end"}
+  ]
+}

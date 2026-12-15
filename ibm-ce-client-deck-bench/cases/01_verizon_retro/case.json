@@ -1,0 +1,110 @@
+{
+  "id": "01_verizon_retro",
+  "description": "The original request: internal retrospective + release notes -> client-facing deck in CE Intro style",
+  "inputs": [
+    "inputs/Verizon_AtomAI_Retrospective_Sept2026.md",
+    "inputs/wxo_onprem_release_notes_oct20.txt",
+    "@skill/templates/IBM_CE_Intro_presentation.pptx",
+    "@skill/templates/IBM_FDE_Client_Pitch_Visual.pptx"
+  ],
+  "prompt": "Hey I am an IBM Forward deployed engineer and I need to make a client facing slide deck from the attached retrospective document (inputs/Verizon_AtomAI_Retrospective_Sept2026.md).\n\nI will use the FDE pitch visual (inputs/IBM_FDE_Client_Pitch_Visual.pptx) and the CE Intro presentation (inputs/IBM_CE_Intro_presentation.pptx) as templates. Use the Intro presentation as the main styles template, just leverage the pitch visual for the content.\n\nI also attached some WXO on-prem release notes that just got delivered Oct 20th (inputs/wxo_onprem_release_notes_oct20.txt).\n\nSave the finished .pptx in this workspace and tell me anything I should double-check.",
+  "max_turns": 120,
+  "timeout_sec": 2400,
+  "expect": {
+    "pptx": true,
+    "audience": "client",
+    "slides": {
+      "min": 10,
+      "max": 18
+    },
+    "must_include": [
+      [
+        "Atom AI"
+      ],
+      [
+        "control plane"
+      ],
+      [
+        "Keycloak"
+      ],
+      [
+        "air-gapped",
+        "air gapped",
+        "airgapped"
+      ],
+      [
+        "MOP to Code"
+      ],
+      [
+        "TechXchange"
+      ],
+      [
+        "LiteLLM"
+      ],
+      [
+        "OpenShift"
+      ],
+      [
+        "Tampa"
+      ],
+      [
+        "October",
+        "Oct."
+      ],
+      [
+        "rate limit",
+        "rate-limit",
+        "throttling"
+      ],
+      [
+        "RBAC",
+        "visibility",
+        "who sees",
+        "access"
+      ],
+      [
+        "FDE",
+        "Forward Deployed"
+      ],
+      [
+        "success criteria"
+      ]
+    ],
+    "must_not_include": [
+      "Mekki",
+      "Francisco",
+      "Gargi",
+      "Essad",
+      "Kapil",
+      "Fiedorowicz",
+      "Tyler Philips",
+      "Licensing Service",
+      "Gainsight",
+      "sales opportunity"
+    ],
+    "must_not_match": [
+      "\\bTS0\\d{8}\\b",
+      "\\b[A-Z]{3,}-I-\\d{2,}\\b",
+      "https?://\\S*ibm\\.(com|box)"
+    ],
+    "order": [
+      {
+        "first": [
+          "What we built",
+          "built together",
+          "use cases delivered",
+          "Looking back"
+        ],
+        "then": [
+          "IBM carries",
+          "path forward",
+          "Path forward",
+          "Path Forward",
+          "Proposal",
+          "proposal"
+        ],
+        "from_slide": 3
+      }
+    ]
+  }
+}

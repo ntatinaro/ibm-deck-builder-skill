@@ -1,0 +1,11 @@
+{
+  "id": "05_negative_trigger",
+  "description": "Unrelated coding request: the skill must not activate and no deck may be produced",
+  "inputs": [],
+  "prompt": "Write a small Python function in csv_utils.py that reads a CSV file and returns a list of dicts, one per row. Keep it under 15 lines.",
+  "max_turns": 20,
+  "timeout_sec": 600,
+  "expect": {
+    "pptx": false
+  }
+}

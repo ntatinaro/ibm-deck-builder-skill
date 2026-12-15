@@ -1,0 +1,199 @@
+{
+  "title": "Atom AI and IBM: looking back, moving forward",
+  "audience": "client",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "IBM Client Engineering  ·  Verizon Atom AI",
+      "title": "Atom AI: looking back, moving forward",
+      "subtitle": "Partnership retrospective and proposed path forward",
+      "date": "October 2026"
+    },
+    {
+      "type": "agenda",
+      "eyebrow": "Agenda",
+      "title": "Today’s conversation",
+      "items": [
+        {"head": "Looking back", "body": "Two years on Atom AI: what we built together, and how we got here."},
+        {"head": "What we heard", "body": "Where the on-prem platform fell short of what a shared, air-gapped service needs."},
+        {"head": "What has changed", "body": "The October 20 on-prem release, and where your open requests stand."},
+        {"head": "A path forward", "body": "A new FDE engagement model, and a re-evaluation built around the control plane."}
+      ]
+    },
+    {
+      "type": "stats",
+      "eyebrow": "Looking back",
+      "title": "What we built together",
+      "subtitle": "Atom AI became one of the earliest on-prem, air-gapped watsonx deployments. The use cases delivered, and Verizon presented MOP to Code at IBM TechXchange.",
+      "stats": [
+        {"value": "5", "label": "use cases delivered: MOP to Code, ChatDB, image sign analysis, PCAP analysis and 5G Splicer"},
+        {"value": "10+", "label": "Agentic AI bootcamps for Verizon teams, the last one run on Atom AI itself"},
+        {"value": "3", "label": "environments: Tampa dev, plus Arlington and Omaha production"}
+      ]
+    },
+    {
+      "type": "timeline",
+      "eyebrow": "Looking back",
+      "title": "Two years on Atom AI",
+      "milestones": [
+        {"date": "Jan 2025", "text": "Engagement begins as Atlas AI, on watsonx.ai"},
+        {"date": "2025", "text": "MOP to Code delivers strong results; presented at IBM TechXchange"},
+        {"date": "Jun–Dec 2025", "text": "ChatDB, image sign, PCAP and 5G Splicer use cases delivered"},
+        {"date": "Jul 2025", "text": "watsonx Orchestrate deployed on-prem, air-gapped"},
+        {"date": "Q3 2025", "text": "Two-day roadmap session with Orchestrate product leaders; weekly RFE calls"},
+        {"date": "Aug 2025 – May 2026", "text": "10+ Agentic AI bootcamps for Verizon teams"},
+        {"date": "Feb 2026", "text": "An active POC blocked by a delayed, failing on-prem upgrade", "tone": "negative"},
+        {"date": "Jun 2026", "text": "watsonx.ai retired; models self-hosted and served via LiteLLM", "tone": "negative"},
+        {"date": "Aug 2026", "text": "Control plane and agent identity demos; no Keycloak support for identity", "tone": "negative"},
+        {"date": "Sep 2026", "text": "IBM software removed from the Tampa dev environment", "tone": "negative"}
+      ],
+      "phases": [
+        {"label": "Building together", "from": 0, "to": 5, "tone": "positive"},
+        {"label": "Losing ground", "from": 6, "to": 9, "tone": "negative"}
+      ]
+    },
+    {
+      "type": "quote",
+      "eyebrow": "What we heard",
+      "quote": "Atom AI will not be IBM’s testing ground.",
+      "response": "We agree. A mature product first, then evaluation, not the reverse.",
+      "response_note": "Everything that follows is built on that principle."
+    },
+    {
+      "type": "columns4",
+      "title": "Where the platform fell short",
+      "intro": "Your use cases worked. The on-prem, air-gapped product experience did not meet the bar for a shared service that other Verizon business units depend on.",
+      "callout_lead": "The impact:",
+      "callout": "an active POC blocked in February 2026, and IBM software removed from your dev environment in September 2026.",
+      "columns": [
+        {"head": "Release lag", "tag": "On-prem 1–2 months behind SaaS",
+         "body": "Development is SaaS-first. **On-prem fixes shipped in the next release**, one to two months later, often alongside new regressions."},
+        {"head": "Fragile upgrades", "tag": "Every upgrade a risk event",
+         "body": "Nearly every install, upgrade or backup **needed Support on live calls**. Patches applied along the way were not documented, and a cert-manager conflict disrupted a platform upgrade."},
+        {"head": "Shared-service gaps", "tag": "Missing multi-tenant controls",
+         "body": "Every user sees every agent. **No per-user or per-BU rate limiting** to protect shared infrastructure, and failures surface as generic 504s, not root causes."},
+        {"head": "Identity mismatch", "tag": "Keycloak not supported",
+         "body": "Agent identity, the feature you found most differentiated, **arrives on-prem in December for IBM Verify and Active Directory only**, not the Keycloak that Atom AI runs on."}
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "What has changed",
+      "title": "The October on-prem release",
+      "subtitle": "Delivered October 20, 2026, mapped to what Atom AI needs as a shared service.",
+      "col_headers": ["Your need", "What’s in the release"],
+      "rows": [
+        {"need": "A lighter install to run", "detail": "Software Hub–independent installation: watsonx Orchestrate installs and upgrades without depending on the Software Hub platform", "highlight": true},
+        {"need": "Scope who sees and builds agents", "detail": "Workspaces restrict builder access across runtime, builder and ADK"},
+        {"need": "Protect shared infrastructure", "detail": "Outbound throttling and rate limiting to external model providers; rate-limiter control for MCP tools"},
+        {"need": "Govern every agent in one place", "detail": "Revamped control plane dashboard and control plane agent, enabled for builders across all form factors"},
+        {"need": "Bring in externally built agents", "detail": "AWS Bedrock AgentCore and A2A agents in the control plane; trace debugging beyond LangGraph span structures"},
+        {"need": "Enforce and measure policy", "detail": "Active/inactive controls, enforcement metrics with consumption APIs, MCP gateway content guardrails and SQL-injection control"},
+        {"need": "Ship agents safely", "detail": "Deployable agent versions, with semantic versioning APIs"},
+        {"need": "Work with Langflow", "detail": "ADK builder UI upgraded to Langflow 1.9"}
+      ],
+      "footnote": "Availability of each capability in the air-gapped, Software Hub–independent build will be confirmed during installation."
+    },
+    {
+      "type": "themes",
+      "eyebrow": "Your open requests",
+      "title": "Where your requests stand",
+      "subtitle": "We are asking IBM Product for a committed date, or a clear “not planned,” on every open item.",
+      "themes": [
+        {"head": "Protecting shared infrastructure", "tag": "Partly addressed in the October release", "tag_tone": "blue",
+         "bullets": ["Throttling and rate limits per user and per business unit", "Configurable timeouts per tool call, needed for the Langflow integration"]},
+        {"head": "Clearer failures", "tag": "Open", "tag_tone": "gray",
+         "bullets": ["Concise, root-cause errors instead of generic 504s", "Clear handling of context-window and vLLM failures"]},
+        {"head": "Instance management and usability", "tag": "Open", "tag_tone": "gray",
+         "bullets": ["Underscores in instance names, and renaming instances on-prem", "A direct link into watsonx Orchestrate, and upload progress for knowledge bases"]},
+        {"head": "Identity and integration", "tag": "Open", "tag_tone": "gray",
+         "bullets": ["Keycloak support for agent identity (December release covers IBM Verify and AD only)", "ADK tool imports from your private registry, and external-chat API errors"]}
+      ]
+    },
+    {
+      "type": "hub",
+      "eyebrow": "The opportunity",
+      "title": "One control plane",
+      "subtitle": "A single place to monitor and govern every agent on Atom AI, wherever it was built.",
+      "sources_label": "Built anywhere",
+      "sources": ["Claude-powered agents", "LangGraph agents", "Langflow flows", "In-house built agents", "watsonx Orchestrate agents"],
+      "hub_title": "watsonx Orchestrate control plane",
+      "capabilities": [
+        {"label": "Monitor", "text": "Dashboards, usage and traces across all agents"},
+        {"label": "Govern", "text": "Controls, guardrails and rate limits applied centrally"},
+        {"label": "Measure", "text": "Enforcement metrics and user feedback, via API"}
+      ],
+      "band": "Deployed in Atom AI  ·  on-prem  ·  air-gapped  ·  your models via LiteLLM"
+    },
+    {
+      "type": "comparison",
+      "eyebrow": "A new engagement model",
+      "title": "Meet the AI FDE",
+      "lead": "Forward Deployed Engineers embed in your environment and own the outcome end to end.",
+      "body": "They design, build and deploy AI solutions alongside your team and IBM developers, on your systems, data and workflows, and stay through to a result you can judge.",
+      "chips_label": "Both capabilities, one team",
+      "chips": ["Engineering depth", "Organizational judgment"],
+      "chips_note": "Engineers who integrate and harden systems on real infrastructure, and who know how to move an issue through IBM.",
+      "before_label": "How it worked before",
+      "after_label": "How AI FDEs work with you now",
+      "rows": [
+        {"label": "Ownership", "before": "Support, Product and account teams each owned a piece of the problem", "after": "One FDE team accountable from install to go/no-go"},
+        {"label": "Installs and upgrades", "before": "Your team ran them, with IBM Support on live calls", "after": "FDEs lead the install, with Support and Product behind them"},
+        {"label": "Documentation", "before": "Patches applied during installs were not always documented", "after": "Every step, patch and workaround recorded in a runbook you keep"},
+        {"label": "Escalations", "before": "Issues bounced between teams and created friction", "after": "FDEs escalate on your side of the table, with full transparency"}
+      ]
+    },
+    {
+      "type": "phases",
+      "eyebrow": "A path forward",
+      "title": ["IBM carries the install.", "You judge the result."],
+      "phases": [
+        {"head": "Provision", "lead": "A fresh OpenShift environment in Tampa dev.", "detail": "Light-touch help from your platform team with access, networking and registry.", "owner": "Led by Verizon", "gate": "Gate: environment ready"},
+        {"head": "Install", "lead": "IBM FDEs lead the full air-gapped install.", "detail": "October on-prem release, Software Hub independent, backed by an IBM Support tiger team and Product.", "owner": "Led by IBM FDEs", "gate": "Gate: clean, documented install"},
+        {"head": "Define", "lead": "Agree one use case and how to judge it.", "detail": "For example: onboard and monitor your Claude-powered agents in the control plane.", "owner": "Joint", "gate": "Gate: signed success criteria"},
+        {"head": "Build", "lead": "IBM FDEs build and deploy it, hands-free for you.", "detail": "On the new instance, measured against the agreed success criteria.", "owner": "Led by IBM FDEs", "gate": "Gate: criteria met"},
+        {"head": "Decide", "lead": "You re-evaluate watsonx Orchestrate on evidence.", "detail": "A clear readout of results, open issues and product status to inform your decision.", "owner": "Verizon decides", "gate": "Go / no-go"}
+      ],
+      "footnote": "Checkpoints, not calendars: each phase clears its gate before the next begins."
+    },
+    {
+      "type": "checklist",
+      "eyebrow": "A path forward",
+      "title": "Proof at every gate",
+      "subtitle": "Every phase ends with something your team can inspect, keep and hold us to.",
+      "items": [
+        {"label": "Provision", "text": "Environment readiness confirmed with your platform team before the install begins"},
+        {"label": "Install", "text": "A complete install runbook: every step, patch and workaround documented, nothing applied off the record"},
+        {"label": "Define", "text": "Signed success criteria and a definition of done for the initial use case"},
+        {"label": "Build", "text": "A working use case on the new instance, scored against those criteria"},
+        {"label": "Decide", "text": "An evaluation readout: results, open issues and product status, with dates"}
+      ]
+    },
+    {
+      "type": "grid4",
+      "eyebrow": "How we work now",
+      "title": ["FDEs become Verizon’s advocate", "inside IBM"],
+      "items": [
+        {"head": "One accountable team", "body": "IBM FDEs own the install and the use case end to end, backed by Support and Product."},
+        {"head": "Full transparency", "body": "Issues escalated inside IBM exactly as you experience them, through clear channels."},
+        {"head": "A live RFE tracker", "body": "Regular RFE reviews and a visibly updated tracker, pushing for firm dates."},
+        {"head": "On-prem parity", "body": "Pressing for same-release fixes, pre-GA on-prem previews and Keycloak support."}
+      ],
+      "footnote": "We are pursuing these product commitments on your behalf and will share confirmed dates as they are agreed."
+    },
+    {
+      "type": "needs",
+      "eyebrow": "The ask",
+      "title": "What we need from you",
+      "items": [
+        {"head": "Sponsor", "body": "Atom AI leadership engaged through one focused re-evaluation and the final go/no-go."},
+        {"head": "Environment", "body": "A fresh OpenShift environment in Tampa dev for IBM FDEs to install into."},
+        {"head": "Platform support", "body": "Light-touch help from your team with access, networking and your private registry."},
+        {"head": "Success criteria", "body": "Agreement on the initial use case, and what success looks like, before we build."}
+      ],
+      "next_step": "A working session with Atom AI leadership and your platform team to confirm the environment, install plan and use case.",
+      "after": "IBM FDEs begin the air-gapped install in Tampa dev, or in a TechZone replica built from your configuration."
+    },
+    {"type": "end"}
+  ]
+}
